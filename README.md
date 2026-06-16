@@ -1,6 +1,6 @@
 # Student Management System
 
-A full-stack Student Management System built using React, Node.js, Express, PostgreSQL, and Prisma ORM.
+A full-stack Student Management System built using React, Node.js, Express.js, PostgreSQL, and Prisma ORM.
 
 ## Features
 
@@ -34,6 +34,7 @@ A full-stack Student Management System built using React, Node.js, Express, Post
 - React Router DOM
 - Axios
 - Tailwind CSS
+- Vite
 
 ### Backend
 
@@ -44,6 +45,23 @@ A full-stack Student Management System built using React, Node.js, Express, Post
 ### Database
 
 - PostgreSQL
+
+## Project Structure
+
+```text
+student-management-system
+│
+├── backend
+│   ├── prisma
+│   ├── src
+│   └── package.json
+│
+├── frontend
+│   ├── src
+│   └── package.json
+│
+└── README.md
+```
 
 ## Installation
 
@@ -64,10 +82,36 @@ npm install
 npm run dev
 ```
 
+## Features Demonstrated
+
+- REST API Development
+- CRUD Operations
+- Database Relationships
+- Search Functionality
+- Pagination
+- Dashboard Analytics
+- React Routing
+- Prisma ORM Integration
+- PostgreSQL Database Design
+
 ## Screenshots
 
-Add project screenshots here.
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Students Page
+
+![Students](screenshots/students.png)
+
+### Add Student
+
+![Add Student](screenshots/add-student.png)
+
+### Student Details
+
+![Student Details](screenshots/student-details.png)
 
 ## Author
 
-Hitesh Pagar
+**Hitesh Pagar**
